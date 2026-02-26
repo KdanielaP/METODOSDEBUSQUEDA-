@@ -1,0 +1,14 @@
+C:\Users\danie\Desktop\MetodosBusqueda\bin\Debug\net6.0\MetodosBusqueda.exe
+C:\Users\danie\Desktop\MetodosBusqueda\bin\Debug\net6.0\MetodosBusqueda.deps.json
+C:\Users\danie\Desktop\MetodosBusqueda\bin\Debug\net6.0\MetodosBusqueda.runtimeconfig.json
+C:\Users\danie\Desktop\MetodosBusqueda\bin\Debug\net6.0\MetodosBusqueda.dll
+C:\Users\danie\Desktop\MetodosBusqueda\bin\Debug\net6.0\MetodosBusqueda.pdb
+C:\Users\danie\Desktop\MetodosBusqueda\obj\Debug\net6.0\MetodosBusqueda.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\danie\Desktop\MetodosBusqueda\obj\Debug\net6.0\MetodosBusqueda.AssemblyInfoInputs.cache
+C:\Users\danie\Desktop\MetodosBusqueda\obj\Debug\net6.0\MetodosBusqueda.AssemblyInfo.cs
+C:\Users\danie\Desktop\MetodosBusqueda\obj\Debug\net6.0\MetodosBusqueda.csproj.CoreCompileInputs.cache
+C:\Users\danie\Desktop\MetodosBusqueda\obj\Debug\net6.0\MetodosBusqueda.dll
+C:\Users\danie\Desktop\MetodosBusqueda\obj\Debug\net6.0\refint\MetodosBusqueda.dll
+C:\Users\danie\Desktop\MetodosBusqueda\obj\Debug\net6.0\MetodosBusqueda.pdb
+C:\Users\danie\Desktop\MetodosBusqueda\obj\Debug\net6.0\MetodosBusqueda.genruntimeconfig.cache
+C:\Users\danie\Desktop\MetodosBusqueda\obj\Debug\net6.0\ref\MetodosBusqueda.dll

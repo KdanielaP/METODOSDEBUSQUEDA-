@@ -1,0 +1,58 @@
+PSEUDOCODIGO - METODOS DE BUSQUEDA
+
+
+BUSQUEDA SECUENCIAL
+
+funcion BusquedaSecuencial(arreglo, numero):
+    para i desde 0 hasta largo del arreglo:
+        si arreglo[i] es igual a numero:
+            retornar i
+    retornar -1
+
+Como funciona:
+- Recorre el arreglo de inicio a fin
+- Compara cada elemento con el numero buscado
+- Si lo encuentra retorna la posicion
+- Si no lo encuentra retorna -1
+
+Complejidad: O(n) - en el peor caso revisa todos los elementos
+
+
+BUSQUEDA BINARIA
+
+funcion BusquedaBinaria(arreglo, numero):
+    inicio = 0
+    fin = largo del arreglo - 1
+
+    mientras inicio sea menor o igual a fin:
+        medio = (inicio + fin) / 2
+
+        si arreglo[medio] es igual a numero:
+            retornar medio
+        si arreglo[medio] es menor a numero:
+            inicio = medio + 1
+        si no:
+            fin = medio - 1
+
+    retornar -1
+
+Como funciona:
+- El arreglo debe estar ordenado
+- Busca el elemento del medio
+- Si el numero es mayor busca en la mitad derecha
+- Si el numero es menor busca en la mitad izquierda
+- Repite hasta encontrarlo o quedarse sin elementos
+
+Complejidad: O(log n) - divide el arreglo a la mitad cada vez
+
+
+CUAL ES MAS EFICIENTE?
+
+La busqueda binaria es mas eficiente porque
+en vez de revisar uno por uno, divide el arreglo
+a la mitad en cada paso.
+
+Ejemplo con 1000 elementos:
+- Secuencial: puede revisar hasta 1000 elementos
+- Binaria: revisa maximo 10 elementos
+
